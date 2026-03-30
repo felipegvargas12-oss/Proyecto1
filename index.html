@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Empresa</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="site-header" role="banner">
+    <div class="container">
+        <a href="/" class="logo" aria-label="Ir al inicio"><img src="assets/logo.svg" alt="Logotipo de la marca"></a>
+        <nav role="navigation" aria-label="Navegación principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#precio">Precios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main role="main">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="container">
+            <h1 id="hero-title">Producto o Servicio Destacado</h1>
+            <p class="lead">Una frase clara y concisa que describe la propuesta de valor principal.</p>
+            <p><a class="cta" href="#contacto">Comenzar ahora</a></p>
+        </div>
+    </section>
+
+    <section id="beneficios" aria-labelledby="beneficios-title">
+        <div class="container">
+            <h2 id="beneficios-title">Beneficios</h2>
+
+            <article aria-labelledby="b1-title">
+                <h3 id="b1-title">Beneficio 1</h3>
+                <p>Descripción breve del primer beneficio y por qué importa al usuario.</p>
+            </article>
+
+            <article aria-labelledby="b2-title">
+                <h3 id="b2-title">Beneficio 2</h3>
+                <p>Descripción breve del segundo beneficio con énfasis en resultados.</p>
+            </article>
+
+            <article aria-labelledby="b3-title">
+                <h3 id="b3-title">Beneficio 3</h3>
+                <p>Descripción breve del tercer beneficio destacando facilidad de uso.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer role="contentinfo">
+    <div class="container">
+        <h2>Contacto</h2>
+        <address id="contacto">
+            <a href="mailto:contacto@miempresa.cl">contacto@miempresa.cl</a><br>
+            Tel: +56 9 0000 0000
+        </address>
+        <p>© <span id="anio"></span> Mi Empresa</p>
+        <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+    </div>
+</footer>
+</body>
+</html>
